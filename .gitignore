@@ -8,6 +8,7 @@ portfolio-gonzalo.html
 # 
 docs/guia-deploy.md
 docs/terraform-cloud-run.md
+docs/guia-netlify.md
 
 CLAUDE.md
 infra/terraform.tfvars
